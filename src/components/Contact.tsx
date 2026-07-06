@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import type { FormEvent } from 'react';
 import { motion } from 'motion/react';
 import { CheckCircle2, Send, Phone, Mail, MapPin, Linkedin, Calendar } from 'lucide-react';
 
@@ -37,7 +38,7 @@ export default function Contact() {
     return Object.keys(newErrors).length === 0;
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     if (validate()) {
       setIsSubmitted(true);

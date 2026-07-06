@@ -70,11 +70,11 @@ export default function Hero() {
            className="relative hidden lg:block h-[80vh]"
         >
           {/* Portrait matching the reference image layout */}
-          <div className="absolute bottom-0 right-0 w-full h-[120%] flex items-end justify-center pointer-events-none">
+          <div className="absolute bottom-0 right-0 w-full h-[160%] flex items-end justify-center pointer-events-none">
             <img 
-               src="https://plain-apac-prod-public.komododecks.com/202607/06/nQwQHRYzX2UmPkqFeaGH/image.png"
+               src="https://plain-apac-prod-public.komododecks.com/202607/06/gkFUXzzdh2wV0xGacAzO/image.png"
                alt="Tarun Shanjay S L"
-               className="w-full max-w-[500px] h-auto object-cover object-bottom filter drop-shadow-2xl pointer-events-auto"
+               className="w-full max-w-[680px] h-auto object-cover object-bottom filter drop-shadow-2xl pointer-events-auto"
                style={{
                  maskImage: 'linear-gradient(to top, rgba(0,0,0,1) 80%, rgba(0,0,0,0) 100%)',
                  WebkitMaskImage: 'linear-gradient(to top, rgba(0,0,0,1) 70%, rgba(0,0,0,0) 100%)'
